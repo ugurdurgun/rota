@@ -1,0 +1,22 @@
+{
+  "name": "rota",
+  "version": "1.0.0",
+  "description": "Haftalık hedeflerden gün planı çıkaran planlama ortağı",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node create-records.js",
+    "watch": "nodemon --ignore '*.json'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ugur Durgun",
+  "license": "ISC",
+  "dependencies": {
+    "colors": "1.4.0",
+    "flatted": "^2.0.1",
+    "uuid": "^7.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.2"
+  }
+}

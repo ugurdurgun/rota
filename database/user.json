@@ -1,0 +1,179 @@
+[[
+  "1",
+  "2",
+  "3"
+],{
+  "id": "4",
+  "name": "5",
+  "goals": "6",
+  "dayPlans": "7"
+},{
+  "id": "8",
+  "name": "9",
+  "goals": "10",
+  "dayPlans": "11"
+},{
+  "id": "12",
+  "name": "13",
+  "goals": "14",
+  "dayPlans": "15"
+},"91e2cb81-e589-4081-bb02-9191fe79899e","Ugur",[
+  "16",
+  "17"
+],[
+  "18",
+  "19",
+  "20",
+  "21"
+],"b632f0d2-31ab-43fa-905b-e876f22b1e54","Ayse",[
+  "22"
+],[
+  "23"
+],"c83c1926-1dd9-4494-870a-b5f57668cdce","Mehmet",[],[],{
+  "id": "24",
+  "title": "25",
+  "period": "26",
+  "tasks": "27",
+  "reflection": null
+},{
+  "id": "28",
+  "title": "29",
+  "period": "30",
+  "tasks": "31",
+  "reflection": "32"
+},{
+  "date": "33",
+  "user": "34",
+  "items": "35"
+},{
+  "date": "36",
+  "user": "34",
+  "items": "37"
+},{
+  "date": "38",
+  "user": "39",
+  "items": "40"
+},{
+  "date": "38",
+  "user": "1",
+  "items": "41"
+},{
+  "id": "42",
+  "title": "43",
+  "period": "26",
+  "tasks": "44",
+  "reflection": null
+},{
+  "date": "33",
+  "user": "45",
+  "items": "46"
+},"7b4a80fa-42aa-41bb-af0d-44c0092c496b","Finish Express video","week",[
+  "47",
+  "48",
+  "49",
+  "50"
+],"ded0e620-dac9-4777-9ad7-8154821c84e3","Come home happy","day",[
+  "51"
+],{
+  "goal": "17",
+  "held": true,
+  "note": "52",
+  "date": "33"
+},"2026-12-01",{
+  "id": "4",
+  "name": "5",
+  "goals": "6",
+  "dayPlans": "7"
+},[
+  "53",
+  "54"
+],"2026-12-02",[
+  "55",
+  "56"
+],"2026-12-03",{
+  "id": "4",
+  "name": "5",
+  "goals": "6",
+  "dayPlans": "7"
+},[
+  "57",
+  "58"
+],[
+  "59",
+  "60"
+],"4baeca1d-67ae-4673-9ceb-20149dc5a56c","Prepare for probability exam",[
+  "61"
+],{
+  "id": "8",
+  "name": "9",
+  "goals": "10",
+  "dayPlans": "11"
+},[
+  "62"
+],{
+  "id": "63",
+  "title": "64",
+  "goal": "16",
+  "done": true
+},{
+  "id": "65",
+  "title": "66",
+  "goal": "16",
+  "done": false
+},{
+  "id": "67",
+  "title": "68",
+  "goal": "16",
+  "done": false
+},{
+  "id": "69",
+  "title": "68",
+  "goal": "16",
+  "done": false
+},{
+  "id": "70",
+  "title": "71",
+  "goal": "17",
+  "done": true
+},"Video took longer than planned, still a good day",{
+  "dayPlan": "18",
+  "task": "47",
+  "done": true
+},{
+  "dayPlan": "18",
+  "task": "51",
+  "done": true
+},{
+  "dayPlan": "19",
+  "task": "47",
+  "done": true
+},{
+  "dayPlan": "19",
+  "task": "48",
+  "done": false
+},{
+  "dayPlan": "20",
+  "task": "48",
+  "done": false
+},{
+  "dayPlan": "20",
+  "task": "49",
+  "done": false
+},{
+  "dayPlan": "21",
+  "task": "48",
+  "done": false
+},{
+  "dayPlan": "21",
+  "task": "50",
+  "done": false
+},{
+  "id": "72",
+  "title": "73",
+  "goal": "22",
+  "done": false
+},{
+  "dayPlan": "23",
+  "task": "61",
+  "done": false
+},"9654e326-f850-43d9-99a2-7252340384c4","Watch video 5","ae1e2232-6bee-4967-8580-b153cf065e35","Write first GET route","17222e68-6404-4036-93f9-e52f92018bfe","Push Rota to GitHub","7907becf-80b2-467c-981c-8a0233bbc722","b737ac38-b884-448a-b4af-2bd06b751ffb","Walk 30 minutes","033eadc8-7b38-4820-aa09-e7fe5db9cb0c","Solve chapter 3"]
